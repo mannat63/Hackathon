@@ -37,7 +37,7 @@ export async function POST(req: Request) {
       email: user?.emailAddresses[0]?.emailAddress || "",
       job_title,
       city,
-      years_of_experience: Number(years_of_experience),
+      years_of_experience,
       industry,
       work_description,
       tools_used,
